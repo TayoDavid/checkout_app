@@ -1,3 +1,3 @@
-# habari_pay_cs
+# checkout_app
 
 A new Flutter project.
