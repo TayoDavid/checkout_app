@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:habari_pay_cs/utils/env_config.dart';
+import 'package:checkout_app/utils/env_config.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
 class CheckoutView extends StatefulWidget {

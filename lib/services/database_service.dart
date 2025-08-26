@@ -1,5 +1,5 @@
-import 'package:habari_pay_cs/models/transaction_response.dart';
-import 'package:habari_pay_cs/utils/app_logger.dart';
+import 'package:checkout_app/models/transaction_response.dart';
+import 'package:checkout_app/utils/app_logger.dart';
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
 

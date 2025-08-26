@@ -1,5 +1,5 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:habari_pay_cs/utils/app_logger.dart';
+import 'package:checkout_app/utils/app_logger.dart';
 
 class AppBlocObserver extends BlocObserver with AppLogger {
   @override

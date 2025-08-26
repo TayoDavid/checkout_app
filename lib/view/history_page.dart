@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:habari_pay_cs/bloc/transaction/transaction_bloc.dart';
-import 'package:habari_pay_cs/utils/extension.dart';
-import 'package:habari_pay_cs/utils/widgets/app_loader.dart';
-import 'package:habari_pay_cs/utils/widgets/app_text.dart';
-import 'package:habari_pay_cs/view/transaction_detail_page.dart';
+import 'package:checkout_app/bloc/transaction/transaction_bloc.dart';
+import 'package:checkout_app/utils/extension.dart';
+import 'package:checkout_app/utils/widgets/app_loader.dart';
+import 'package:checkout_app/utils/widgets/app_text.dart';
+import 'package:checkout_app/view/transaction_detail_page.dart';
 
 class HistoryPage extends StatefulWidget {
   const HistoryPage({super.key});

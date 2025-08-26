@@ -1,9 +1,9 @@
-import 'package:habari_pay_cs/models/initiate_request.dart';
-import 'package:habari_pay_cs/models/initiate_response.dart';
-import 'package:habari_pay_cs/models/transaction_response.dart';
-import 'package:habari_pay_cs/network/network_client.dart';
-import 'package:habari_pay_cs/services/database_service.dart';
-import 'package:habari_pay_cs/utils/app_logger.dart';
+import 'package:checkout_app/models/initiate_request.dart';
+import 'package:checkout_app/models/initiate_response.dart';
+import 'package:checkout_app/models/transaction_response.dart';
+import 'package:checkout_app/network/network_client.dart';
+import 'package:checkout_app/services/database_service.dart';
+import 'package:checkout_app/utils/app_logger.dart';
 import 'package:tuple/tuple.dart';
 
 class PaymentDataProvider with AppLogger {

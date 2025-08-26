@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:habari_pay_cs/utils/env_config.dart';
+import 'package:checkout_app/utils/env_config.dart';
 import 'package:tuple/tuple.dart';
 
 const successCode = [200, 201];

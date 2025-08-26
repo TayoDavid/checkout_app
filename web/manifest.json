@@ -1,6 +1,6 @@
 {
-    "name": "habari_pay_cs",
-    "short_name": "habari_pay_cs",
+    "name": "checkout_app",
+    "short_name": "checkout_app",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

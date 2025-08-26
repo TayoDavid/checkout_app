@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:habari_pay_cs/bloc/transaction/transaction_bloc.dart';
-import 'package:habari_pay_cs/models/initiate_request.dart';
-import 'package:habari_pay_cs/models/transaction_response.dart';
-import 'package:habari_pay_cs/utils/extension.dart';
-import 'package:habari_pay_cs/utils/money_input_formater.dart';
-import 'package:habari_pay_cs/utils/validator.dart';
-import 'package:habari_pay_cs/utils/widgets/app_loader.dart';
-import 'package:habari_pay_cs/utils/widgets/app_text.dart';
-import 'package:habari_pay_cs/utils/widgets/checkout_view.dart';
-import 'package:habari_pay_cs/utils/widgets/text_field.dart';
-import 'package:habari_pay_cs/view/history_page.dart';
+import 'package:checkout_app/bloc/transaction/transaction_bloc.dart';
+import 'package:checkout_app/models/initiate_request.dart';
+import 'package:checkout_app/models/transaction_response.dart';
+import 'package:checkout_app/utils/extension.dart';
+import 'package:checkout_app/utils/money_input_formater.dart';
+import 'package:checkout_app/utils/validator.dart';
+import 'package:checkout_app/utils/widgets/app_loader.dart';
+import 'package:checkout_app/utils/widgets/app_text.dart';
+import 'package:checkout_app/utils/widgets/checkout_view.dart';
+import 'package:checkout_app/utils/widgets/text_field.dart';
+import 'package:checkout_app/view/history_page.dart';
 
 class InitiatePaymentPage extends StatefulWidget {
   const InitiatePaymentPage({super.key});

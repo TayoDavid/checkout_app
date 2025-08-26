@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "habari_pay_cs" "\0"
+            VALUE "FileDescription", "checkout_app" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "habari_pay_cs" "\0"
+            VALUE "InternalName", "checkout_app" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "habari_pay_cs.exe" "\0"
-            VALUE "ProductName", "habari_pay_cs" "\0"
+            VALUE "OriginalFilename", "checkout_app.exe" "\0"
+            VALUE "ProductName", "checkout_app" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

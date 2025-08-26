@@ -1,7 +1,7 @@
-import 'package:habari_pay_cs/data/data_providers/payment_data_provider.dart';
-import 'package:habari_pay_cs/models/initiate_request.dart';
-import 'package:habari_pay_cs/models/initiate_response.dart';
-import 'package:habari_pay_cs/models/transaction_response.dart';
+import 'package:checkout_app/data/data_providers/payment_data_provider.dart';
+import 'package:checkout_app/models/initiate_request.dart';
+import 'package:checkout_app/models/initiate_response.dart';
+import 'package:checkout_app/models/transaction_response.dart';
 import 'package:tuple/tuple.dart';
 
 class PaymentRepository {

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:habari_pay_cs/utils/widgets/app_text.dart';
-import 'package:habari_pay_cs/view/history_page.dart';
-import 'package:habari_pay_cs/view/initiate_payment_page.dart';
+import 'package:checkout_app/utils/widgets/app_text.dart';
+import 'package:checkout_app/view/history_page.dart';
+import 'package:checkout_app/view/initiate_payment_page.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});

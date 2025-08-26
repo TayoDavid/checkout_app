@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:habari_pay_cs/models/transaction_response.dart';
-import 'package:habari_pay_cs/utils/extension.dart';
-import 'package:habari_pay_cs/utils/widgets/app_text.dart';
+import 'package:checkout_app/models/transaction_response.dart';
+import 'package:checkout_app/utils/extension.dart';
+import 'package:checkout_app/utils/widgets/app_text.dart';
 
 class TransactionDetailPage extends StatelessWidget {
   const TransactionDetailPage({super.key, required this.transaction});

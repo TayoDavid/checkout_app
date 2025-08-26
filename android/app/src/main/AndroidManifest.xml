@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="habari_pay_cs"
+        android:label="checkout_app"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -1,4 +1,4 @@
-import 'package:habari_pay_cs/models/base_model.dart';
+import 'package:checkout_app/models/base_model.dart';
 
 class InitiateRequest extends BaseModel {
   final double amount;

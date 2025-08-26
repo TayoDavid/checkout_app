@@ -1,4 +1,4 @@
-package com.example.habari_pay_cs
+package com.example.checkout_app
 
 import io.flutter.embedding.android.FlutterActivity
 

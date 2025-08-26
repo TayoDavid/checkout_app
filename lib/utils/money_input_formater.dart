@@ -1,6 +1,6 @@
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
-import 'package:habari_pay_cs/utils/extension.dart';
+import 'package:checkout_app/utils/extension.dart';
 
 class MoneyInputFormatter extends TextInputFormatter {
   // Regular expression to match digits and a decimal point

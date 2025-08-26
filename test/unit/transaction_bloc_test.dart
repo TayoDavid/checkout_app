@@ -1,7 +1,7 @@
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:habari_pay_cs/bloc/transaction/transaction_bloc.dart';
-import 'package:habari_pay_cs/data/repositories/payment_repository.dart';
+import 'package:checkout_app/bloc/transaction/transaction_bloc.dart';
+import 'package:checkout_app/data/repositories/payment_repository.dart';
 import 'package:mockito/annotations.dart';
 
 import 'transaction_bloc_test.mocks.dart';
